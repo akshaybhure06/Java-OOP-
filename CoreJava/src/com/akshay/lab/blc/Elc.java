@@ -1,0 +1,10 @@
+package com.akshay.lab.blc;
+
+public class Elc {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
