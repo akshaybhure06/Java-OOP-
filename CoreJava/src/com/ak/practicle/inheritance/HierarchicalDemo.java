@@ -2,7 +2,7 @@ package com.ak.practicle.inheritance;
 
 import java.util.Scanner;
 
-class Shape
+class Shape 
 {
 protected double x;
 public Shape(double x)
